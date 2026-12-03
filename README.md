@@ -7,7 +7,7 @@
 | **URL** | https://www.youtube.com/watch?v=S6k-Q5am5nc |
 | **Length** | 5:41 (341 s) · published 2019-07-18 |
 | **Software shown** | HeavyM Live, version `1.11.Test_Layers_10` (Windows 10). Project title bar: `HeavyM Live - v1.11.Test_Layers_10 - Untitled.hm` |
-| **Files here** | `frames/`: 114 frames, one every **3 s** from 0:00 to 5:39, named `NNNN_MMmSSs.png`, 1278×720, player controls not included · `transcript.md`: full captions with timestamps |
+| **Files here** | `frames/`: 114 frames, one every **3 s** from 0:00 to 5:39, named `NNNN_MMmSSs_stepNN-what-is-happening.png` (frame number, time, and the README step it belongs to), 1278×720, player controls not included · `transcript.md`: full captions with timestamps |
 
 > **Note from the channel's own description:** "Warning: this is an HeavyM 1.11 tutorial." Newer HeavyM versions have a different interface, so expect menus to have moved. The *concepts* below still apply.
 
@@ -25,18 +25,18 @@
 
 ### 1. Intro: the finished result (0:00–0:18)
 
-![Finished mapping](frames/0003_00m09s.png)
-![Setup with laptop](frames/0005_00m15s.png)
+![Finished mapping](frames/0003_00m09s_step01-intro-the-finished-result.png)
+![Setup with laptop](frames/0005_00m15s_step01-intro-the-finished-result.png)
 
 - **Said:** "Hello and welcome to this HeavyM introduction tutorial… To create a mapping, we simply need a computer with HeavyM, a projector and any kind of volume to project on."
 - **Shown:** The HeavyM logo, then the result: the white sculpture lit with a blue–green gradient rhombus in the middle and white "repeated outline" patterns on the side faces. At 0:15 the camera pulls back to show the laptop beside it with the HeavyM interface on screen. The projector is not in shot until the end (5:24).
 
 ### 2. Interface overview (0:19–1:13)
 
-![Splash screen](frames/0007_00m21s.png)
-![Welcome window](frames/0008_00m24s.png)
-![Toolbar labelled](frames/0014_00m42s.png)
-![Properties panels labelled](frames/0019_00m57s.png)
+![Splash screen](frames/0007_00m21s_step02-interface-overview.png)
+![Welcome window](frames/0008_00m24s_step02-interface-overview.png)
+![Toolbar labelled](frames/0014_00m42s_step02-interface-overview.png)
+![Properties panels labelled](frames/0019_00m57s_step02-interface-overview.png)
 
 - **Said:** The welcome window gives access to help and learning resources. The work area is the artboard, and "the darker rectangle is the projection zone." The toolbar holds the main features. The layers panel manages groups and shapes. The properties panels add and set effects and media. A project is divided into sequences, organised in the sequencer. The tempo and audio modules match sound and visuals.
 - **Shown (exact labels):**
@@ -53,18 +53,18 @@
 
 ### 3. Opening the projection (1:14–1:37)
 
-![Projection setup](frames/0026_01m18s.png)
-![Choosing display 1](frames/0030_01m30s.png)
+![Projection setup](frames/0026_01m18s_step03-opening-the-projection.png)
+![Choosing display 1](frames/0030_01m30s_step03-opening-the-projection.png)
 
 - **Said:** There are two options. **Windowed** gives a preview on your computer. **Fullscreen** launches the projection on one or more screens ("your displays have to be in 'extend' mode"). Here: fullscreen on display 1, the projector. The same options are in the **Projection** menu. "You can activate the cursor to see the pointer in the projection."
 - **Shown:** The `Projection setup` dialog: `Choose your display` · `Windowed` (Width `800`, Height `600`) · `Fullscreen`: "Select the screens you want to use." The screen tiles are `Desk` and `1`, and `1` is selected. In the inset camera view, the sculpture goes from a Windows desktop image to plain grey projector light.
 
 ### 4. Drawing faces and mapping the structure (1:38–2:20)
 
-![First face](frames/0036_01m48s.png)
-![Faces growing](frames/0040_02m00s.png)
-![All faces placed](frames/0044_02m12s.png)
-![Fine-tuning](frames/0047_02m21s.png)
+![First face](frames/0036_01m48s_step04-drawing-faces-and-mapping-the-structure.png)
+![Faces growing](frames/0040_02m00s_step04-drawing-faces-and-mapping-the-structure.png)
+![All faces placed](frames/0044_02m12s_step04-drawing-faces-and-mapping-the-structure.png)
+![Fine-tuning](frames/0047_02m21s_step05-group-effects-outline-filling-transformation.png)
 
 - **Said:** "Drag & drop shapes from the toolbar and place their points to map your volume." Turn on **Magnet mode** to snap points together. Faces appear in the layer list, where you can rename, hide or lock them. You can also draw faces point by point with **Draw mode**. Finish by "adjusting points with the arrow keys."
 - **Shown:** Triangles are dragged onto the canvas one at a time (`Face 3`, `Face 4`, … `Face 9`). Each corner is dragged until, in the camera inset, the projected outline sits on the real edge of the sculpture. The face counter climbs `1/500` → `7/500`. The pen tool (Draw mode) is used for the last faces (≈2:06). The result is 7 faces: one central rhombus plus 6 triangles around it, all in `Group 1`.
@@ -72,9 +72,9 @@
 
 ### 5. Group effects: Outline, Filling, Transformation (2:21–2:37)
 
-![Outline Border](frames/0048_02m24s.png)
-![Outline Line thickness](frames/0050_02m30s.png)
-![Outline Repeat](frames/0052_02m36s.png)
+![Outline Border](frames/0048_02m24s_step05-group-effects-outline-filling-transformation.png)
+![Outline Line thickness](frames/0050_02m30s_step05-group-effects-outline-filling-transformation.png)
+![Outline Repeat](frames/0052_02m36s_step05-group-effects-outline-filling-transformation.png)
 
 - **Said:** Remove the default white **Border**, switch other effects on with the ON/OFF toggles above the tabs, then vary parameters and combine effects. "These effects are applied to all faces in Group 1."
 - **Settings visible (Outline panel, Group 1):** tabs `Border` / `Line` / `Repeat`, each with its own toggle.
@@ -86,9 +86,9 @@
 
 ### 6. Creating groups of shapes (2:38–3:15)
 
-![New group](frames/0055_02m45s.png)
-![Gradient fill](frames/0059_02m57s.png)
-![Transformation Structure](frames/0064_03m12s.png)
+![New group](frames/0055_02m45s_step06-creating-groups-of-shapes.png)
+![Gradient fill](frames/0059_02m57s_step06-creating-groups-of-shapes.png)
+![Transformation Structure](frames/0064_03m12s_step06-creating-groups-of-shapes.png)
 
 - **Said:** Create a new group to apply different effects. Add a **Filling** effect and combine it with a **Transformation** effect.
 - **Shown:** `Group 2` is created and the central rhombus (`Face 9`) is moved into it. Group 1 now has only the 6 triangles.
@@ -98,31 +98,31 @@
 
 ### 7. Adding sequences (3:13–3:22)
 
-![Second sequence](frames/0067_03m21s.png)
+![Second sequence](frames/0067_03m21s_step07-adding-sequences.png)
 
 - **Said:** "In the timeline, we can then create a new sequence. In it, we can add different effects or content."
 - **Shown:** The `+` in the sequencer adds card `1` next to card `0`. In sequence 1 the effects are back to defaults (thin white borders), so each sequence is a separate "scene" with its own settings on the same mapped faces.
 
 ### 8. Projecting media in player shapes (3:23–3:58)
 
-![Player shape](frames/0071_03m33s.png)
-![Display mode menu](frames/0074_03m42s.png)
-![Solo group display](frames/0077_03m51s.png)
+![Player shape](frames/0071_03m33s_step08-projecting-media-in-player-shapes.png)
+![Display mode menu](frames/0074_03m42s_step08-projecting-media-in-player-shapes.png)
+![Solo group display](frames/0077_03m51s_step08-projecting-media-in-player-shapes.png)
 
 - **Said:** Besides effects, there are **multimedia sources**, held in **player** shapes. A video is added. Resize with `[Alt] + drag`. The three display modes are **Background** (the player in its entirety), **All Groups** (media shown in all faces) and **Solo Group** (media shown in one group only).
 - **Shown:** A `Player 1` layer (a rectangle with a grid) appears. In `Selected Players` (`Sequence 1`), media `HMLoop_Mercury.m…` (≈6 s loop) is loaded with play/pause/stop and a scrubber. `Change Content` icons: file/camera, webcam (tooltip `Live Cam`), and three more (not named on screen), plus a `T` for text. The player is stretched over the whole projection zone. The right‑click menu on the player layer offers `Solo Group Display ▸ (Group 2 / Group 1)`, `All Groups Display`, `Background Display`. The camera shows the purple/teal blob video covering the wall (Background), only the faces (All Groups), or one group (Solo).
 
 ### 9. Combining media with built‑in effects (3:59–4:19)
 
-![Stripes over video](frames/0082_04m06s.png)
-![Group 1 outside fill](frames/0086_04m18s.png)
+![Stripes over video](frames/0082_04m06s_step09-combining-media-with-built-in-effects.png)
+![Group 1 outside fill](frames/0086_04m18s_step09-combining-media-with-built-in-effects.png)
 
 - **Said:** "Players can also be combined with effects from the library… Here, the Stripes effect is applied on top of the video."
 - **Shown:** Group 2 → Filling → `Special` → `Stripes`: Color black, Speed `50`, Stripes Width `20`, Path Direction `42 deg`. The video shows through between black stripes. For Group 1, `Special` → `Swipe (solo)` and `Outside` are tried (Fill Percentage `50`, Path Origin `Custom`), and the Outline `Line` effect is switched on.
 
 ### 10. Output effects: Post Shaders (4:20–4:36)
 
-![Post shaders strobe](frames/0091_04m33s.png)
+![Post shaders strobe](frames/0091_04m33s_step10-output-effects-post-shaders.png)
 
 - **Said:** Output effects "are applied on a whole sequence and not contained in groups." Turn on a **Post Shader**. They are organised in a list. "Here, the Strobe effect affects the whole sequence 1."
 - **Shown:** Panel `Post Shaders` (`All groups`) → `Add shaders +` → `Strobe`, `Fixed` value `0` → `46`.
@@ -130,16 +130,16 @@
 
 ### 11. Preparing a performance: durations and transitions (4:37–5:21)
 
-![Durations](frames/0095_04m45s.png)
-![Transitions](frames/0098_04m54s.png)
-![Playback](frames/0105_05m15s.png)
+![Durations](frames/0095_04m45s_step11-preparing-a-performance-durations-and-transitions.png)
+![Transitions](frames/0098_04m54s_step11-preparing-a-performance-durations-and-transitions.png)
+![Playback](frames/0105_05m15s_step11-preparing-a-performance-durations-and-transitions.png)
 
 - **Said:** Before a show, set durations and transitions between sequences. A **Transition** effect can run at the start and end of a selected sequence. The video is hidden in sequence 0, then the sequencer is played to show the transitions.
 - **Shown:** Sequence durations are changed from `4 beats` to time values `00:00:05` (seq 0) and `00:00:10` (seq 1). Panel `Transitions` (`All groups`) has toggles for `Start animation` and `End animation`. Families tried: `Swipe`, `Stars`, `Fade`, with Path Direction `0 deg`. The global play button runs the show: seq 0 (gradient rhombus) for 5 s, a transition, then seq 1 (stripes + video + strobe) for 10 s. The timer counts `00:00:03 … 00:00:14`.
 
 ### 12. Outro (5:22–5:41)
 
-![Final result](frames/0110_05m30s.png)
+![Final result](frames/0110_05m30s_step12-outro.png)
 
 - **Said:** "That's it for the basics of video mapping with HeavyM! You are now ready to create your first project." Check out other tutorials.
 - **Shown:** Wide shots of the finished show. The **projector is visible on the table, a short distance in front of and below the sculpture**, pointing up at it. Ends on the HeavyM logo.
